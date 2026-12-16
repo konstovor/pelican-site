@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cool-site - Константин</title><link>https://github.io/konstovor/pelican-site/</link><description/><atom:link href="https://github.io/konstovor/pelican-site/feeds/konstantin.rss.xml" rel="self"/><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0300</lastBuildDate><item><title>Что такое Pelican</title><link>https://github.io/konstovor/pelican-site/chto-takoe-pelican.html</link><description>&lt;p&gt;Pelican — генератор статических сайтов на Python. Он превращает файлы Markdown в HTML.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Картинка для сайта" src="https://github.io/konstovor/pelican-site/images/kartinka.png"&gt;&lt;/p&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Константин</dc:creator><pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate><guid>tag:github.io,2026-12-16:/konstovor/pelican-site/chto-takoe-pelican.html</guid><category>программирование</category><category>python</category><category>pelican</category></item><item><title>Локальный сервер</title><link>https://github.io/konstovor/pelican-site/lokalnyi-server.html</link><description>&lt;p&gt;Локальный сервер позволяет открыть сайт по адресу http://localhost:8000.&lt;/p&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Константин</dc:creator><pubDate>Sat, 12 Dec 2026 00:00:00 +0300</pubDate><guid>tag:github.io,2026-12-12:/konstovor/pelican-site/lokalnyi-server.html</guid><category>программирование</category><category>python</category><category>server</category></item><item><title>Формулы LaTeX</title><link>https://github.io/konstovor/pelican-site/formuly-latex.html</link><description>&lt;p&gt;Формула в строке: $\int_0^1 x^2\,dx = \frac{1}{3}$&lt;/p&gt;
+&lt;p&gt;Формула отдельным блоком:&lt;/p&gt;
+&lt;p&gt;$$
+E = mc^2
+$$&lt;/p&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Константин</dc:creator><pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate><guid>tag:github.io,2026-12-08:/konstovor/pelican-site/formuly-latex.html</guid><category>математика</category><category>latex</category><category>mathjax</category></item><item><title>Работа в Obsidian</title><link>https://github.io/konstovor/pelican-site/rabota-v-obsidian.html</link><description>&lt;p&gt;Obsidian хранит заметки в обычных файлах Markdown.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;заголовки&lt;/li&gt;
+&lt;li&gt;списки&lt;/li&gt;
+&lt;li&gt;ссылки&lt;/li&gt;
+&lt;/ul&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Константин</dc:creator><pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate><guid>tag:github.io,2026-12-05:/konstovor/pelican-site/rabota-v-obsidian.html</guid><category>заметки</category><category>obsidian</category><category>markdown</category></item><item><title>Моя первая заметка</title><link>https://github.io/konstovor/pelican-site/pervaia-zametka.html</link><description>&lt;hr&gt;
+&lt;p&gt;title: Моя статья
+date: 2026-10-25
+category: заметки
+tags: [python, pelican]&lt;/p&gt;
+&lt;hr&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Константин</dc:creator><pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate><guid>tag:github.io,2026-12-01:/konstovor/pelican-site/pervaia-zametka.html</guid><category>заметки</category><category>python</category><category>pelican</category></item></channel></rss>
